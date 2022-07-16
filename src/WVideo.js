@@ -22,10 +22,12 @@ const WVideo = ({navigation, focused, route}) => {
     <ScrollView>
       <View style={styles.tobbar}>
         <Pressable style={styles.videobar}>
-          <Ionicons name="videocam-outline" size={50} color={focused ? 'tomato': 'black'} />
+          <Ionicons name="videocam-outline" size={50} color={focused ? 'tomato': 'white'} />
+          <Text>VIDEOS</Text>
         </Pressable>
         <Pressable style={styles.imagebar} onPress={gotoImages}>
-          <Ionicons name="images-outline" size={50} color={'black'} />
+          <Ionicons name="images-outline" size={50} color={'white'} />
+          <Text>IMAGES</Text>
         </Pressable>
       </View>
       <View style={styles.view}>
@@ -60,6 +62,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingLeft: 15,
+    backgroundColor: "#1B2430",
   },
   video: {
     width: 150,
@@ -67,7 +70,7 @@ const styles = StyleSheet.create({
     margin: 5,
   },
   tobbar: {
-    backgroundColor: '#F5FCFF',
+    backgroundColor: '#4B8673',
     width: '100%',
     flexDirection: 'row',
     justifyContent: 'space-around',

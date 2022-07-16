@@ -12,6 +12,7 @@ const Whatsapp = ({route, navigation}) => {
 
   return (
     <Stack.Navigator
+    style = {styles.main}
     screenOptions={{
         headerShown: false,
       }}
@@ -25,4 +26,8 @@ const Whatsapp = ({route, navigation}) => {
 
 export default Whatsapp;
 
-const styles = StyleSheet.create({});
+const styles = StyleSheet.create({
+  main: {
+    backgroundColor: "#1B2430",
+  }
+});
