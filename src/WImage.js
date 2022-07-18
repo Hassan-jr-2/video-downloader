@@ -10,8 +10,26 @@ import React, {useState, useEffect} from 'react';
 import * as ScopedStorage from 'react-native-scoped-storage';
 import {getAndroidDir} from '../Permission';
 import Ionicons from 'react-native-vector-icons/Ionicons';
+import RNFS from'react-native-fs'
 
 const WImage = ({navigation, route, focused}) => {
+  const LOCAL_PATH_TO_VIDEO = '/storage/emulated/0/Pictures/test1.mp4'
+// test
+// RNFS.downloadFile({
+//   fromUrl: 'https://fb.watch/eejrYTSEIK/',
+//   toFile: LOCAL_PATH_TO_VIDEO,
+// }).then(() => {
+//   console.log('successful video download! Save LOCAL_PATH_TO_VIDEO onto device for later use')
+// })
+async function test  (){
+  await fetch('https://fb.watch/eejrYTSEIK/').then((res) => {
+    console.log(res);
+  })
+}
+test()
+// end
+
+
   const {imageS} = route.params;
 
   const gotoVideos = () => {

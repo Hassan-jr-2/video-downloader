@@ -17,7 +17,7 @@ import RNFetchBlob from 'rn-fetch-blob';
 import Video from 'react-native-video';
 
 const App = () => {
-  const REMOTE_IMAGE_PATH = 'https://fb.watch/eejrYTSEIK/';
+  const REMOTE_IMAGE_PATH = 'https://fb.watch/eejrYTSEIK.mp4';
   //  http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
   const checkPermission = async () => {
     // Function to check the platform
