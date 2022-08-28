@@ -1,2 +1,2 @@
 # video-downloader
-WhatsApp status Saver and  Video downloader
+This app in built using React Native 
