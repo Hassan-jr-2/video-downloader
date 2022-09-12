@@ -3,4 +3,4 @@ This app in built using *React Native*.
 It's Cross Platform mobile application.
 
 Once launched the app will be able to download videos from all social media platfo
-###This app is still in development.... 
+##*This app is still in development....* 
