@@ -1,3 +1,5 @@
+This app in built using *React Native*.
+It's Cross Platform( Android and iOS) mobile application.
 # video-downloader
 
 
